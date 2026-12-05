@@ -693,6 +693,8 @@ Multi-Cloud | Cybersecurity
 ---
 
 [Return to Episode 00](README.md) |
+[Enterprise Administration Scenarios](Enterprise-Scenarios.md) |
 [Return to MS-102 Learning Journey](../README.md)
 
 > Understand → Implement → Verify → Troubleshoot → Document → Share
+
