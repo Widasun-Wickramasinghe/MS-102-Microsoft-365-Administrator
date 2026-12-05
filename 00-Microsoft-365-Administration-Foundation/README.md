@@ -416,11 +416,14 @@ documented MS-102 learning journey.
 
 | Document | Description |
 |---|---|
-| [Microsoft 365 Admin Center Technical Reference Guide](Admin-Center-Overview.md) | Detailed administrative features, submenus, enterprise use cases and security considerations |
-| [Microsoft 365 Enterprise Administration Scenarios](Enterprise-Scenarios.md) | Twelve proposed enterprise solution designs, implementation plans, validation criteria and future PunchiLab exercises |
+| [Microsoft 365 Admin Center Technical Reference Guide](Admin-Center-Overview.md) | Administrative features, submenus, enterprise use cases and security considerations |
+| [Microsoft 365 Enterprise Administration Scenarios](Enterprise-Scenarios.md) | Twelve proposed enterprise solution designs and future PunchiLab exercises |
+| [Microsoft 365 Practical Evidence](Practical-Evidence.md) | 21 screenshot-based technical observations, learning outcomes and enterprise applications |
+| [Screenshot Evidence Directory](Screenshots/) | Supporting screenshots from the Microsoft 365 administration simulation lab |
 
-Permitted and sanitized practical evidence
-will be added as this learning journey progresses.
+All practical evidence represents a controlled
+learning environment rather than a production
+customer implementation.
 
 ---
 
