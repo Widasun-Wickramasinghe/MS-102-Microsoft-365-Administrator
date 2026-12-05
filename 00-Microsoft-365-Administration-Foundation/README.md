@@ -414,9 +414,13 @@ documented MS-102 learning journey.
 
 ## 15. Supporting Documentation
 
-Detailed administrative feature explanations,
-enterprise scenarios, and permitted practical
-evidence will be added to this episode.
+| Document | Description |
+|---|---|
+| [Microsoft 365 Admin Center Technical Reference Guide](Admin-Center-Overview.md) | Detailed administrative features, submenus, enterprise use cases and security considerations |
+
+Additional enterprise practical scenarios and
+permitted lab evidence will be published as this
+learning journey progresses.
 
 ---
 
