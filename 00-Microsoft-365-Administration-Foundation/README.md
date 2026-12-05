@@ -1,444 +1,372 @@
-# Episode 00 – Microsoft 365 Administration Foundation
+# MS-102 – Microsoft 365 Administrator
 
-### MS-102 Learning Journey | Technical Documentation
+### Professional Technical Portfolio | Microsoft Cloud Administration
 
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-0078D4?style=for-the-badge)
 ![MS-102](https://img.shields.io/badge/MS--102-Learning_Journey-0078D4?style=for-the-badge)
-![Foundation](https://img.shields.io/badge/Level-Foundation-107C10?style=for-the-badge)
-![Status](https://img.shields.io/badge/Foundation_Review-Completed-107C10?style=for-the-badge)
-
-**Author:** Widasun Wickramasinghe  
-**Role:** Systems Engineer  
-**Environment:** Microsoft 365 Administrator Essentials – Simulation Lab  
-**Training:** MS-102T00-A  
-**Learning Type:** Administrative Exploration and Foundation Knowledge
+![Microsoft Entra](https://img.shields.io/badge/Microsoft_Entra-0078D4?style=for-the-badge)
+![Microsoft Defender](https://img.shields.io/badge/Microsoft_Defender-005A9E?style=for-the-badge)
+![Microsoft Purview](https://img.shields.io/badge/Microsoft_Purview-742774?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In_Progress-orange?style=for-the-badge)
 
 ---
 
-## 1. Introduction
+## About This Repository
 
-Microsoft 365 administration extends beyond creating
-users, assigning licenses, and managing email services.
+This repository documents my professional learning
+journey toward Microsoft 365 administration and
+the MS-102 certification exam.
 
-Modern enterprise administration requires an understanding
-of cloud identity, collaboration, endpoint management,
-cybersecurity, compliance, service availability,
-licensing, governance, and artificial intelligence.
+As a Systems Engineer, my objective is to develop
+practical knowledge of enterprise cloud administration,
+identity management, cybersecurity, compliance,
+and Microsoft 365 service operations.
 
-As part of my MS-102 learning journey, I began by
-exploring the Microsoft 365 admin center to establish
-a comprehensive foundation before progressing into
-advanced configuration and implementation scenarios.
+This portfolio combines:
 
-This article documents my administrative exploration,
-technical understanding, and interpretation of
-real-world enterprise use cases.
+- Microsoft 365 Administrator Essentials simulation labs
+- Technical foundation documentation
+- Enterprise solution design
+- Independent PunchiLab implementations
+- Configuration and validation procedures
+- Troubleshooting and investigation
+- PowerShell and Microsoft Graph automation
+- Practical evidence and lessons learned
 
----
-
-## 2. Learning Objectives
-
-- Understand the Microsoft 365 administration ecosystem.
-- Explore the central administrative dashboard.
-- Identify core administrative capabilities.
-- Understand user and group lifecycle management.
-- Understand administrative roles and least privilege.
-- Explore licensing and subscription management.
-- Understand service health and operational monitoring.
-- Explore organizational settings and governance.
-- Identify specialized administration portals.
-- Understand Copilot and AI agent administration.
-- Relate administrative capabilities to enterprise scenarios.
+The objective is not simply to prepare for an exam,
+but to develop practical enterprise engineering
+capabilities through continuous hands-on learning.
 
 ---
 
-## 3. Understanding the Microsoft 365 Ecosystem
+## Learning Objectives
 
-Microsoft 365 is an integrated cloud platform that
-combines productivity, collaboration, identity,
-security, compliance, and device management.
+- Deploy and manage Microsoft 365 tenants.
+- Implement and manage Microsoft Entra identity.
+- Manage users, groups, roles, and licenses.
+- Implement secure authentication and access controls.
+- Understand hybrid identity architecture.
+- Manage security and threats using Microsoft Defender XDR.
+- Understand Microsoft Purview compliance capabilities.
+- Implement enterprise governance and security controls.
+- Develop automation and troubleshooting skills.
+- Maintain professional technical documentation.
 
-The Microsoft 365 admin center provides a central
-administrative interface for managing organizational
-services and accessing specialized administration portals.
+---
 
-However, enterprise administration frequently requires
-administrators to work across multiple management
-portals depending on their responsibilities.
-
-### Conceptual Administration Architecture
+## Microsoft 365 Administration Ecosystem
 
 ```mermaid
 flowchart TD
-    A[Microsoft 365 Admin Center]
-    A --> B[Microsoft Entra]
-    A --> C[Microsoft Intune]
-    A --> D[Microsoft Defender XDR]
-    A --> E[Microsoft Purview]
-    A --> F[Exchange Online]
-    A --> G[SharePoint Online]
-    A --> H[Microsoft Teams]
-    A --> I[Power Platform]
-    A --> J[Microsoft Azure]
+    A[Microsoft 365 Administration]
+    A --> B[Tenant Management]
+    A --> C[Identity and Access]
+    A --> D[Security Operations]
+    A --> E[Compliance and Data Governance]
+    A --> F[Collaboration and Endpoint Services]
+
+    B --> G[Microsoft 365 Admin Center]
+    C --> H[Microsoft Entra ID]
+    D --> I[Microsoft Defender XDR]
+    E --> J[Microsoft Purview]
+    F --> K[Exchange, Teams and SharePoint]
+    F --> L[Microsoft Intune]
 ```
 
-This diagram represents administrative navigation
-and management relationships rather than technical
-service dependencies.
+This diagram represents conceptual administrative
+responsibilities and technology relationships.
 
 ---
 
-## 4. Simulation Lab Environment
+## Technical Learning Index
 
-The training environment provided access to a
-Microsoft 365 tenant and Windows virtual machines.
+### Episode 00 – Microsoft 365 Administration Foundation
 
-| Component | Purpose |
-|---|---|
-| LON-DC1 | On-premises domain controller |
-| LON-CL1 | Domain-based Windows client environment |
-| LON-CL2 | Additional Windows client environment |
-| Microsoft 365 Tenant | Cloud service administration |
-| MOD Administrator | Initial tenant administration |
-| Microsoft Edge | Browser-based administrative access |
+**Status:** Completed – Foundation Exploration and Documentation
 
-The environment provides a foundation for exploring
-cloud administration and future hybrid identity scenarios.
+**Environment:** Microsoft 365 Administrator Essentials Simulation Lab
 
----
+**Learning Type:** Administrative Exploration and Enterprise Solution Design
 
-## 5. Initial Administrative Access
-
-The initial learning activity involved:
-
-1. Accessing the simulation environment.
-2. Signing into the provided Windows virtual machines.
-3. Accessing the Microsoft 365 admin center.
-4. Reviewing the administrative account context.
-5. Observing the multifactor authentication requirement.
-6. Exploring the administrative dashboard.
-7. Reviewing the available navigation categories.
-
-### Security Observation
-
-The multifactor authentication prompt highlighted
-the importance of protecting privileged administrative
-accounts.
-
-In enterprise environments, administrative access
-should follow least privilege, strong authentication,
-appropriate role assignments, and regular access reviews.
-
----
-
-## 6. Microsoft 365 Admin Center Dashboard
-
-The dashboard provides an organizational overview
-and highlights administrative activities requiring attention.
-
-During my exploration, I observed the following
-information in the training tenant.
-
-| Dashboard Metric | Observed Value |
-|---|---|
-| Active users in the organization | 33 |
-| Microsoft 365 license indicator | 40/40 |
-| Active Microsoft 365 users across apps | 20 |
-| Total agents displayed | 437 |
-| Services with reported issues | 3 |
-| User accounts with reported issues | 0 |
-| Domain issues detected | None |
-
-These values represent a point-in-time observation
-of the simulation tenant and are not production metrics.
-
-The dashboard also highlighted service advisories,
-Copilot configuration recommendations, agent licensing,
-and domain health.
-
-### Enterprise Relevance
-
-An administrator can use the dashboard as a starting
-point for daily operational reviews, identifying
-service disruptions, licensing requirements, and
-configuration issues requiring further investigation.
-
-Dashboard indicators should be validated against
-the relevant detailed reports before taking action.
-
----
-
-## 7. Core Administrative Capabilities
-
-| Administrative Area | Primary Responsibility |
-|---|---|
-| Home | Organizational overview and administrative priorities |
-| Users | User accounts, contacts, guests and deleted users |
-| Copilot | AI adoption, configuration and governance |
-| Agents | AI agent discovery, management and governance |
-| Apps | Organizational application management |
-| Teams & Groups | Collaboration groups and shared resources |
-| Roles | Administrative permissions and delegation |
-| Resources | Rooms, equipment and sites |
-| Marketplace | Product and service discovery |
-| Billing | Subscriptions, licensing and costs |
-| Support | Technical support and service requests |
-| Settings | Organization-wide configuration |
-| Setup | Deployment, migration and onboarding |
-| Reports | Usage, adoption and organizational insights |
-| Health | Service availability and operational monitoring |
-| Admin Centers | Specialized workload administration |
-
-Understanding these capabilities helps administrators
-identify the appropriate management interface when
-responding to business requirements.
-
----
-
-## 8. Specialized Administration Portals
-
-| Admin Center | Primary Technical Responsibility |
-|---|---|
-| Microsoft Entra | Identity and access management |
-| Microsoft Intune | Endpoint and application management |
-| Microsoft Defender XDR | Threat detection and security operations |
-| Microsoft Purview | Information protection and compliance |
-| Exchange | Email and messaging administration |
-| SharePoint | Content, sites and collaboration |
-| Microsoft Teams | Communication and collaboration policies |
-| Power Platform | Low-code environments and governance |
-| Microsoft Azure | Cloud infrastructure and services |
-
-The Microsoft 365 admin center acts as a central
-administrative entry point, while specialized portals
-provide workload-specific configuration capabilities.
-
-Access to these capabilities depends on licensing,
-administrative roles, and tenant configuration.
-
----
-
-## 9. Real-World Enterprise Scenarios
-
-The following scenarios illustrate how the administrative
-features explored during this foundation exercise
-can support enterprise business requirements.
-
-These are proposed use cases, not completed
-implementations from this exercise.
-
-### Scenario 01 – Employee Onboarding
-
-A new employee requires an organizational identity,
-Microsoft 365 services, email, collaboration tools,
-and secure access to business resources.
-
-Relevant capabilities:
-
-- User creation
-- License assignment
-- Group membership
-- Exchange Online
-- Microsoft Entra ID
-- Microsoft Intune
-
-### Scenario 02 – Employee Offboarding
-
-An employee leaves the organization and access
-must be removed while preserving required business data.
-
-Relevant capabilities:
-
-- Block sign-in
-- Revoke active sessions
-- Review group memberships
-- Manage mailbox and OneDrive data
-- Recover licenses
-- Apply retention requirements
-
-### Scenario 03 – Delegated Administration
-
-A helpdesk team requires password reset capabilities
-without receiving unrestricted tenant access.
-
-Relevant capabilities:
-
-- Administrative roles
-- Least privilege
-- Administrative units
-- Privileged Identity Management
-- Administrative auditing
-
-### Scenario 04 – Service Disruption Investigation
-
-Multiple employees report problems accessing
-Microsoft 365 email services.
-
-Relevant capabilities:
-
-- Service health
-- Incident and advisory investigation
-- Network connectivity
-- Exchange administration
-- Microsoft support requests
-
-### Scenario 05 – License Optimization
-
-An organization needs to reduce unnecessary
-subscription costs.
-
-Relevant capabilities:
-
-- License inventory
-- Usage reports
-- Subscription management
-- License assignment reviews
-- Cost management
-
-### Scenario 06 – Secure AI Adoption
-
-An organization plans to introduce Microsoft Copilot
-and AI agents into its business processes.
-
-Relevant capabilities:
-
-- Copilot administration
-- Agent governance
-- Application permissions
-- Microsoft Purview
-- Data access reviews
-- Licensing and cost management
-
----
-
-## 10. Security and Governance Considerations
-
-Microsoft 365 administrators must consider security
-and governance throughout the administrative lifecycle.
-
-Important principles include:
-
-- Multifactor authentication for administrative access.
-- Least-privilege role assignments.
-- Separation of administrative and daily-use accounts.
-- Privileged access management.
-- Regular user and guest access reviews.
-- Secure application permissions.
-- Data classification and information protection.
-- License and subscription governance.
-- Monitoring of service health and security events.
-- Controlled deployment of AI capabilities.
-
-These principles provide a foundation for implementing
-a Zero Trust security approach.
-
----
-
-## 11. Key Learning Outcomes
-
-Through this foundation exercise, I developed
-an understanding of:
-
-- The overall Microsoft 365 administration ecosystem.
-- Centralized and workload-specific administration.
-- User, group, and license management responsibilities.
-- Administrative delegation and access governance.
-- Operational monitoring and service health.
-- Organizational configuration and deployment.
-- Enterprise collaboration administration.
-- AI and agent governance considerations.
-- The relationship between identity, security,
-  compliance, and productivity services.
-
-This exercise established the conceptual foundation
-required for subsequent hands-on implementation labs.
-
----
-
-## 12. Future Hands-on Development
-
-I plan to extend this foundation through structured
-simulation exercises and independent implementations
-in my personal Microsoft cloud lab, PunchiLab.
-
-Planned practical areas include:
-
-- Microsoft 365 tenant configuration
-- User lifecycle management
-- Group-based licensing
-- Custom domain administration
-- Administrative units
-- Privileged Identity Management
-- Conditional Access
-- External collaboration governance
-- Exchange Online administration
-- Microsoft Intune integration
-- Microsoft Defender XDR
-- Microsoft Purview
-- PowerShell and Microsoft Graph automation
-
----
-
-## 13. Conclusion
-
-Effective Microsoft 365 administration requires
-more than familiarity with individual administrative
-settings.
-
-It requires an understanding of how identity,
-productivity, security, compliance, licensing,
-and operational management work together to
-support organizational requirements.
-
-Exploring the Microsoft 365 admin center has
-provided me with a structured foundation for
-developing these capabilities through further
-practical implementation and technical investigation.
-
-This episode represents the beginning of my
-documented MS-102 learning journey.
-
----
-
-## 14. Official Learning Resources
-
-- [Microsoft 365 Admin Center](https://admin.microsoft.com/)
-- [Microsoft 365 Documentation](https://learn.microsoft.com/en-us/microsoft-365/)
-- [Microsoft Entra Documentation](https://learn.microsoft.com/en-us/entra/)
-- [Microsoft Intune Documentation](https://learn.microsoft.com/en-us/intune/)
-- [Microsoft Defender XDR Documentation](https://learn.microsoft.com/en-us/defender-xdr/)
-- [Microsoft Purview Documentation](https://learn.microsoft.com/en-us/purview/)
-- [MS-102 Exam](https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/)
-
----
-
-## 15. Supporting Documentation
+This episode establishes a foundation for understanding
+the Microsoft 365 administration ecosystem,
+administrative responsibilities, specialized portals,
+and enterprise business scenarios.
 
 | Document | Description |
 |---|---|
-| [Microsoft 365 Admin Center Technical Reference Guide](Admin-Center-Overview.md) | Administrative features, submenus, enterprise use cases and security considerations |
-| [Microsoft 365 Enterprise Administration Scenarios](Enterprise-Scenarios.md) | Twelve proposed enterprise solution designs and future PunchiLab exercises |
-| [Microsoft 365 Practical Evidence](Practical-Evidence.md) | 21 screenshot-based technical observations, learning outcomes and enterprise applications |
-| [Screenshot Evidence Directory](Screenshots/) | Supporting screenshots from the Microsoft 365 administration simulation lab |
+| [Foundation Technical Article](00-Microsoft-365-Administration-Foundation/README.md) | Microsoft 365 administration foundation, architecture, observations and learning outcomes |
+| [Admin Center Technical Reference Guide](00-Microsoft-365-Administration-Foundation/Admin-Center-Overview.md) | Administrative features, technical explanations and enterprise applications |
+| [Enterprise Administration Scenarios](00-Microsoft-365-Administration-Foundation/Enterprise-Scenarios.md) | Twelve proposed enterprise solution designs and implementation plans |
+| [Practical Evidence](00-Microsoft-365-Administration-Foundation/Practical-Evidence.md) | Screenshot-based technical observations and learning outcomes |
+| [Screenshots Directory](00-Microsoft-365-Administration-Foundation/Screenshots/) | Supporting simulation lab evidence |
 
-All practical evidence represents a controlled
-learning environment rather than a production
-customer implementation.
+### Episode 00 Learning Outcomes
+
+- Microsoft 365 administration ecosystem
+- User and group lifecycle management
+- Administrative roles and delegation
+- Licensing and financial governance
+- Microsoft 365 service health
+- Organizational settings and deployment
+- Collaboration and resource administration
+- Copilot and AI agent governance
+- Specialized administrative portals
+- Enterprise solution planning
+
+---
+
+## MS-102 Learning Roadmap
+
+The following roadmap organizes my ongoing
+technical learning and practical development.
+
+| Learning Area | Status |
+|---|---|
+| Microsoft 365 Administration Foundation | Completed |
+| Deploy and Manage a Microsoft 365 Tenant | Planned |
+| Implement and Manage Microsoft Entra Identity and Access | Planned |
+| Manage Security and Threats using Microsoft Defender XDR | Planned |
+| Manage Compliance using Microsoft Purview | Planned |
+| Advanced PunchiLab Implementations | Planned |
+| PowerShell and Microsoft Graph Automation | Planned |
+| MS-102 Exam Preparation | Planned |
+
+Additional episodes will be published as
+individual learning activities are completed.
+
+This is my personal learning roadmap rather than
+a reproduction of the official exam syllabus.
+
+---
+
+## Learning Environments
+
+### Environment 01 – Microsoft Simulation Labs
+
+**Training:** MS-102T00-A – Microsoft 365 Administrator Essentials
+
+The simulation environment provides structured
+learning activities involving Microsoft 365
+administration and related infrastructure.
+
+The simulation labs are used to develop:
+
+- Administrative foundation knowledge
+- Guided configuration experience
+- Technical understanding
+- Validation and troubleshooting skills
+- Professional documentation
+
+### Environment 02 – PunchiLab
+
+PunchiLab is my personal Microsoft cloud learning
+environment for independent practical implementation,
+technical investigation, and enterprise solution testing.
+
+| Technology | Learning Purpose |
+|---|---|
+| Microsoft 365 E5 | Enterprise productivity, administration and security |
+| Microsoft Entra ID P2 | Identity security and governance |
+| Microsoft Intune | Endpoint and application management |
+| Microsoft Defender for Endpoint | Endpoint security |
+| Microsoft Defender XDR | Security operations and investigation |
+| Microsoft Purview | Information protection and compliance |
+| Active Directory Domain Services | Hybrid identity scenarios |
+| Windows Virtual Machines | Configuration and validation |
+| PowerShell | Administrative automation |
+| Microsoft Graph | API-based administration |
+
+Feature availability depends on licensing,
+configuration, and applicable subscription costs.
+
+---
+
+## Future PunchiLab Practical Projects
+
+| Project ID | Practical Project | Status |
+|---|---|---|
+| PL-MS102-01 | Tenant configuration and domain validation | Planned |
+| PL-MS102-02 | Employee onboarding and group-based licensing | Planned |
+| PL-MS102-03 | Secure employee offboarding | Planned |
+| PL-MS102-04 | Scoped administrative delegation | Planned |
+| PL-MS102-05 | PIM and Conditional Access integration | Planned |
+| PL-MS102-06 | Secure external collaboration | Planned |
+| PL-MS102-07 | License inventory and optimization | Planned |
+| PL-MS102-08 | Microsoft 365 service troubleshooting | Planned |
+| PL-MS102-09 | Data protection and recovery testing | Planned |
+| PL-MS102-10 | Copilot and AI governance assessment | Planned |
+| PL-MS102-11 | Hybrid identity integration | Planned |
+| PL-MS102-12 | Integrated Zero Trust implementation | Planned |
+
+These projects represent planned MS-102 portfolio
+implementations. Related technologies may have been
+explored previously in other learning tracks.
+
+---
+
+## Technical Documentation Methodology
+
+Every practical project will follow a structured
+engineering and documentation methodology.
+
+```mermaid
+flowchart TD
+    A[Understand the Technology]
+    A --> B[Define Business Requirements]
+    B --> C[Design the Solution]
+    C --> D[Implement Configuration]
+    D --> E[Validate and Test]
+    E --> F{Expected Results?}
+    F -->|No| G[Troubleshoot]
+    G --> D
+    F -->|Yes| H[Document Evidence]
+    H --> I[Review Security and Governance]
+    I --> J[Share Knowledge]
+```
+
+### Standard Lab Documentation
+
+Each future practical lab will include,
+where applicable:
+
+1. Lab overview
+2. Business requirements
+3. Learning objectives
+4. Technical prerequisites
+5. Architecture and solution design
+6. Implementation procedures
+7. Configuration evidence
+8. Validation and testing
+9. Troubleshooting
+10. Security and governance considerations
+11. Rollback and cleanup
+12. Key learning outcomes
+13. Official references
+
+---
+
+## Repository Structure
+
+```text
+MS-102-Microsoft-365-Administrator/
+|
+|-- README.md
+|
+|-- 00-Microsoft-365-Administration-Foundation/
+|   |-- README.md
+|   |-- Admin-Center-Overview.md
+|   |-- Enterprise-Scenarios.md
+|   |-- Practical-Evidence.md
+|   |-- Screenshots/
+|       |-- README.md
+|       |-- Supporting lab images
+|
+|-- Future learning episodes
+```
+
+The repository will expand as new simulation
+labs and independent practical projects
+are completed.
+
+---
+
+## Portfolio Progress
+
+| Portfolio Milestone | Status |
+|---|---|
+| Professional GitHub profile | Completed |
+| MS-102 repository initialization | Completed |
+| Episode 00 foundation article | Completed |
+| Admin center technical reference | Completed |
+| Enterprise solution scenarios | Completed |
+| Practical evidence documentation | Completed |
+| Screenshot integration | Completed |
+| Main repository indexing | Completed after verification |
+| Technical blog publication | Planned |
+| LinkedIn knowledge sharing | Planned |
+| Additional MS-102 simulation labs | Planned |
+| Advanced PunchiLab projects | Planned |
+| MS-102 certification exam | Planned |
+
+---
+
+## Security, Privacy and Responsible Documentation
+
+All practical activities are performed within
+controlled and authorized learning environments.
+
+Public documentation will not intentionally include:
+
+- Passwords or authentication secrets
+- Temporary Access Pass codes
+- Authentication tokens or MFA QR codes
+- Sensitive tenant identifiers
+- Confidential organizational information
+- Production customer data
+
+Simulation screenshots are included only where
+publication is permitted and sensitive information
+has been appropriately removed.
+
+Proposed enterprise scenarios are clearly distinguished
+from completed practical implementations.
+
+---
+
+## Official Microsoft Learning Resources
+
+- [MS-102 Exam](https://learn.microsoft.com/en-us/credentials/certifications/exams/ms-102/)
+- [Microsoft 365 Documentation](https://learn.microsoft.com/en-us/microsoft-365/)
+- [Microsoft 365 Administration](https://learn.microsoft.com/en-us/microsoft-365/admin/)
+- [Microsoft Entra](https://learn.microsoft.com/en-us/entra/)
+- [Microsoft Intune](https://learn.microsoft.com/en-us/intune/)
+- [Microsoft Defender XDR](https://learn.microsoft.com/en-us/defender-xdr/)
+- [Microsoft Purview](https://learn.microsoft.com/en-us/purview/)
+- [Microsoft Graph](https://learn.microsoft.com/en-us/graph/)
+- [Microsoft PowerShell](https://learn.microsoft.com/en-us/powershell/)
+- [Microsoft Zero Trust](https://learn.microsoft.com/en-us/security/zero-trust/)
 
 ---
 
 ## About the Author
 
-**Widasun Wickramasinghe**
+### Widasun Wickramasinghe
 
-Systems Engineer | Enterprise Infrastructure |
-Multi-Cloud | Cybersecurity
+**Systems Engineer**
 
-- [LinkedIn](https://www.linkedin.com/in/widasun-wickramasinghe-785081140)
-- [GitHub Portfolio](https://github.com/Widasun-Wickramasinghe)
+Enterprise Infrastructure | Multi-Cloud |
+Microsoft 365 | Identity Management | Cybersecurity
+
+My professional development focuses on enterprise
+infrastructure, cloud administration, identity
+security, endpoint management, cybersecurity,
+automation, and continuous technical learning.
+
+This repository represents my ongoing commitment
+to developing practical engineering capabilities
+and sharing technical knowledge.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/widasun-wickramasinghe-785081140)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/Widasun-Wickramasinghe)
 
 ---
 
-> Understand → Implement → Verify → Troubleshoot → Document → Share
+## Disclaimer
 
-[Return to MS-102 Learning Journey](../README.md)
+This is an independent educational and professional
+development portfolio.
+
+It is not an official Microsoft publication,
+production customer implementation, or claim
+of Microsoft certification.
+
+Product names and trademarks belong to their
+respective owners.
+
+---
+
+> Understand → Design → Implement → Verify → Troubleshoot → Document → Share
+
+**Continuous Learning. Practical Engineering. Knowledge Sharing.**
